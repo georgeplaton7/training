@@ -1,0 +1,149 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid black;
+    width: 100%;
+}
+
+.board-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+}
+
+.column {
+    display: flex;
+    border: 2px solid black;
+    height: 100vh;
+    width: 300px;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.column-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    background-color: lightgray;
+    border-bottom: 2px solid black;
+}
+
+.button {
+    padding: 10px 20px;
+    font-size: 16px;
+}
+
+#todo-create-container {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#todo-create-btn {
+    display: flex;
+    justify-content: center;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.card {
+    display: flex;
+    width: 100%;
+    padding: 20px;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    min-width: 400px;
+}
+
+.modal-content {
+    width: 500px;
+    padding: 20px;
+    background-color: white;
+}
+
+.modal-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.form-group label {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 30%;
+}
+
+.form-group input {
+    padding: 10px 20px;
+    width: 80%;
+}
+
+.task-card {
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    border: 2px solid green;
+    margin: 5px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px #777272;
+    cursor: grab;
+}
+
+.task-card.dragging {
+    opacity: 0.3;
+}
+
+.column.drag-over {
+    background-color: #e8f4e8;
+}

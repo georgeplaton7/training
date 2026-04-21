@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+  <link rel="stylesheet" href="styles.css"></link>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<div id="mainContent">
+  <div class="header">
+    <h3>Login system</h3>
+  </div>
+
+  <div class="container">
+    <div id="login">
+      <form id="loginForm" class="form">
+        <h3>Login</h3>
+        <div class="form-group">
+          <label for="username">
+            Username
+          </label>
+          <input id="username" name="username" type="text" placeholder="Username" value="alice@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="password">
+            Password
+          </label>
+          <input id="password" name="password" type="password" placeholder="Password" value="Test123" required />
+        </div>
+
+        <button id="loginFormBtn" type="submit" class="button" disabled>Login</button>
+      </form>
+    </div>
+    <div id="authenticatedContainer" style="display:none">
+      <div id="currentUser"></div>
+      <div id="logout">
+        <button id="logoutBtn" class="button">Logout</button>
+      </div>
+
+      <div id="adminPanel" style="display:none">
+        <h3>All Users (Admin Only)</h3>
+        <div id="usersTable"></div>
+
+        <h3>Audit Log (Admin Only)</h3>
+        <div id="auditTable"></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="index.css"/>
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <div class="main">
+        <div class="header">
+            <h2>Expenses</h2>
+            <div class="account-info">
+                <span class="account-info-username"></span>
+                <button class="account-info-logout">SignOut</button>
+            </div>
+        </div>
+
+        <div id="loading" class="hidden">Loading...</div>
+
+        <div id="login" class="hidden">
+            <h2>Login</h2>
+            <form id="loginForm" name="loginForm">
+                <div class="form-group">
+                    <label for="username">
+                        Username
+                    </label>
+                    <input type="text" id="username"
+                           name="username" required minlength="1"
+                           maxlength="100"
+                           value="expensifytest@mailinator.com"
+                    ></input>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">
+                        Password
+                    </label>
+                    <input type="password" id="password"
+                           name="password" required minlength="4"
+                           maxlength="20"
+                           value="hire_me"
+                    ></input>
+                </div>
+
+                <button id="loginBtn" type="submit" class="button" disabled>Login</button>
+
+            </form>
+
+        </div>
+
+        <div id="transactionsPage" class="hidden">
+            <h2>Transactions</h2>
+            <div class="transactions-table">
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>

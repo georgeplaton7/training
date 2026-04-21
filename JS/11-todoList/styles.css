@@ -1,0 +1,133 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid green;
+    width: 100%;
+}
+
+.todo-list-container {
+    display: flex;
+    flex-direction: column;
+    height: 500px;
+    width: 100%;
+    border: 1px solid green;
+}
+
+.todo {
+    display: flex;
+    padding: 10px 20px;
+    background-color: #f3e4d4;
+    border: 1px solid green;
+    justify-content: space-between;
+    cursor: grab;
+}
+
+.todo.dragging {
+    opacity: 0.3;
+}
+
+.todo.completed {
+    background-color: lightgreen;
+}
+
+.todo-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.todo-created-date {
+    font-size: 12px;
+    color: dimgray;
+}
+
+.todo-controls {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.todo-button {
+    padding: 10px 20px;
+    width: 100px;
+}
+
+.controls {
+    display: flex;
+    width: 100%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+#create-todo-form {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 5px;
+}
+
+.form-group label {
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-bottom: 10px;
+}
+
+.form-group input {
+    padding: 15px;
+    width: 500px;
+}
+
+#addBtn {
+    padding: 15px;
+}
+
+#main-container {
+    display: flex;
+    width: 800px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0 auto;
+    gap: 15px;
+}
+
+.todo-filters {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 5px;
+    padding: 10px 20px;
+    width: 100%;
+}
+
+.todo-filter {
+    display: flex;
+    border: 1px solid green;
+    width: 100%;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.todo-filter.active {
+    background-color: green;
+    color: white;
+}

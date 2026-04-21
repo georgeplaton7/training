@@ -1,0 +1,43 @@
+Memory Card Game
+================
+
+Time limit: 1 hour
+Rules: Vanilla HTML, CSS, and JavaScript only. No jQuery, no frameworks, no libraries, no npm. Just open index.html in a browser.
+
+The Challenge:
+--------------
+Build a memory card matching game. The board has a grid of face-down cards. Each card has a matching pair somewhere on the board. The player flips two cards at a time -- if they match, they stay face-up. If they don't match, they flip back face-down after a short delay. The game ends when all pairs are found.
+
+Requirements:
+-------------
+1) The board should be a 4x4 grid (8 pairs = 16 cards total). Use simple symbols, emoji, letters, or colors as the card faces -- whatever you prefer.
+
+2) Cards start face-down. Clicking a card flips it face-up. The player can flip at most two cards per turn.
+
+3) If the two flipped cards match, they remain face-up (visually distinct -- e.g., greyed out, highlighted, or removed).
+
+4) If they don't match, both cards flip back face-down after ~1 second. During this 1-second delay, the player should NOT be able to flip other cards.
+
+5) Display a move counter that tracks how many attempts (pairs flipped) the player has made.
+
+6) Display a timer that starts when the first card is clicked and shows elapsed time in seconds.
+
+7) When all pairs are found, show a "You Win!" message with the final move count and time.
+
+8) Include a "New Game" button that shuffles the board and resets the move counter and timer.
+
+9) The game should look clean and be usable. Cards should have a visible hover state and a flip animation or visual transition when revealed.
+
+Hints:
+------
+- Fisher-Yates shuffle is the standard way to randomize an array.
+- Use CSS transitions or classes to handle the flip effect.
+- Think about how you'll prevent clicks during the comparison delay.
+
+Stretch goals (if you finish early):
+-------------------------------------
+- Add a difficulty selector (4x4, 6x6).
+- Track and display the best score (fewest moves) using localStorage.
+- Add a card flip animation using CSS transform (rotateY).
+
+Start by creating index.html in this folder. Good luck.

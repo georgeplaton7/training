@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TODO List</title>
+  <link rel="stylesheet" href="styles.css"></link>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<div id="main-container">
+  <div class="header">
+    <h2>Todo list</h2>
+  </div>
+    <div class="todo-filters">
+        <div class="todo-filter" id="allTodos">All</div>
+        <div class="todo-filter" id="openTodos">Open</div>
+        <div class="todo-filter" id="completedTodos">Completed</div>
+    </div>
+  <div class="todo-list-container">
+
+  </div>
+  <div class="controls">
+    <form name="create-todo" id="create-todo-form">
+      <div class="form-group">
+<!--        <label for="input">What needs to be done?</label>-->
+        <input type="text" placeholder="What needs to be done?" name="input" id="input"/>
+      </div>
+      <button type="submit" id="addBtn">Add</button>
+    </form>
+
+  </div>
+</div>
+
+</body>
+</html>

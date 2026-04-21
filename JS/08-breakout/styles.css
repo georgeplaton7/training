@@ -1,0 +1,60 @@
+:root {
+    --grid-rows: 30;
+    --grid-columns: 20;
+    --grid-cell-width: 20px;
+}
+body {
+    font-family: sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 960px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border-bottom: 1px solid green;
+}
+
+#grid {
+    display: grid;
+    grid-template-rows: repeat(var(--grid-rows), 1fr);
+    grid-template-columns: repeat(var(--grid-columns), 1fr);
+    gap: 1px;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+.grid-cell {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: var(--grid-cell-width);
+    height: var(--grid-cell-width);
+    /*border: 1px solid white;*/
+    /*border-collapse: unset;*/
+}
+
+.grid-board {
+    display: flex;
+    background-color: red;
+}
+
+.grid-ball {
+    background-color: white;
+}
+
+.grid-brick {
+    background-color: green;
+}

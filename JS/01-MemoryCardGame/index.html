@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Card Game</title>
+     <link href="style.css" rel="stylesheet" type="text/css">
+    <script defer src="index.js"></script>
+
+</head>
+<body>
+     <div id="mainContent" class="app">
+        <div class="header">
+            <h2> Memory card game</h2>
+            <div>
+                Timer: <span id="timer">10:00</span>
+            </div>
+        </div>
+    
+        <div class="container">
+            <div class="configuration">
+                <input type="number" value="5" placeholder="Rows" class="input" name="rows" id="rows"/>
+                <input type="number" value="5" placeholder="Columns" class="input" name="columns" id="columns"/>
+
+                <button class="button" id="startGameBtn">Start game</button>
+                <button class="button" id="viewAllCardsBtn">View All cards</button>
+            </div>
+             <div class="container stats">
+                <h3 id="statusText"></h3>
+                <h3 id="retriesText"></h3>
+
+            </div>
+            <div class="cards" id="cards">
+
+            </div>
+        </div>
+     </div>
+</body>
+</html>

@@ -1,0 +1,113 @@
+body {
+    font-family: 'Arial', sans-serif;
+    font-size: 20px;
+    box-sizing: border-box;
+}
+
+#main-container {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    width: 960px;
+}
+
+.header {
+    display: flex;
+    border-bottom: 2px solid black;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.panel {
+    display: flex;
+    width: 200px;
+    height: 200px;
+}
+
+.panel.disabled {
+    opacity: 0.6;
+    pointer-events: none;
+    cursor: not-allowed;
+}
+
+.game {
+    margin: 20px auto;
+    width: 400px;
+}
+
+.board {
+    position: relative;
+}
+
+.center {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: black;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 100;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.active {
+    opacity: 0.8;
+    background-color: pink;
+    animation: pulse 0.5s ease-in-out;
+}
+
+@keyframes pulse {
+    0% {transform: scale(0.8)}
+    50% {transform: scale(1.1)}
+    100% {transform: scale(1)}
+}
+
+.top-left-panel {
+    display: flex;
+    border-top-left-radius: 100%;
+    background-color: red;
+}
+
+.top-right-panel {
+    display: flex;
+    border-top-right-radius: 100%;
+    background-color: green;
+}
+
+.bottom-left-panel {
+    display: flex;
+    border-bottom-left-radius: 100%;
+    background-color: blue;
+}
+
+.bottom-right-panel {
+    display: flex;
+    border-bottom-right-radius: 100%;
+    background-color: yellow;
+}
+
+.controls {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.button {
+    margin: 0 auto;
+    padding: 10px 25px;
+    justify-content: center;
+}
+
+.panel:hover {
+    border: 5px solid #3ce3c1;
+    box-sizing: border-box;
+}

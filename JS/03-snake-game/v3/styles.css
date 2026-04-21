@@ -1,0 +1,80 @@
+
+:root {
+    --rows: 10;
+    --cell-size: 25px;
+}
+
+body {
+    box-sizing: border-box;
+
+}
+
+.main-container {
+    width: 960px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0 auto;
+}
+
+#mainGrid {
+    display: grid;
+    grid-template-rows: repeat(var(--rows), 1fr);
+    grid-template-columns: repeat(var(--rows), 1fr);
+    width: calc(var(--rows) * var(--cell-size));
+    height: calc(var(--rows) * var(--cell-size));
+    gap: 1px;
+    margin-top: 15px;
+}
+
+.cell {
+    display: flex;
+    width: var(--cell-size);
+    height: var(--cell-size);
+    background-color: #cdc9c9;
+}
+
+.cell.black {
+    background-color: black;
+    border-bottom: 5px solid green;
+    box-sizing: border-box;
+}
+
+.header {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid green;
+}
+
+
+.food {
+    background-color: #69a134;
+    border: 1px solid #2e322e;
+    box-sizing: border-box;
+}
+
+.snakeHead {
+    background-color: #d829bb;
+    border: 1px solid #2e322e;
+    box-sizing: border-box;
+}
+
+.snakeBody {
+    background-color: #d5a4c8;
+    border: 1px solid #2e322e;
+    box-sizing: border-box;
+}
+
+.button {
+    padding: 10px 15px;
+    background-color: #3cb6b4;
+    border-radius: 15px;
+}
+
+.button:hover {
+    background-color: #215353;
+    color: white;
+}

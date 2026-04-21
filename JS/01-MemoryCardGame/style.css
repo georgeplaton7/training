@@ -1,0 +1,60 @@
+ body {
+            font-size: 14px;
+            font-family: 'Arial', sans-serif;
+        }
+        .app {
+            max-width: 960px;
+            margin: 10px auto;
+            padding: 20px;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            border-bottom: 2px solid green;
+        }
+        .card {
+            padding: 20px;
+            border: 1px solid rgb(207, 207, 207);
+            border-width: 1px;
+        }
+
+        .button {
+            padding: 10px 20px;
+            background-color: green;
+            color: white;
+        }
+
+        .danger {
+            background-color: red;
+            color: white;
+        }
+
+        .input {
+            padding: 10px 20px;
+        }
+
+        .cards {
+            display: grid;
+            margin-top: 20px;
+            gap: 5px;
+        }
+
+        .card {
+            background-color: rgb(199, 196, 196);
+            padding: 20px;
+            /* place-self: center; */
+            text-align: center;
+        }
+
+        .opaque {
+            background-color: gray;
+            color: gray;
+        }
+
+        .active {
+            background-color: green;
+            padding: 20px;
+            color: white;
+        }

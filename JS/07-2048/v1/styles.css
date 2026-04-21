@@ -1,0 +1,49 @@
+:root {
+    --grid-rows: 4;
+    --grid-columns: 4;
+    --grid-cell-width: 100px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+#main-container {
+    display: flex;
+    width: 960px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    width: 100%;
+    border-bottom: 1px solid green;
+    justify-content: space-between;
+}
+
+#game-area {
+    display: grid;
+    margin: 25px auto;
+    grid-template-rows: repeat(var(--grid-rows), 1fr);
+    grid-template-columns: repeat(var(--grid-columns), 1fr);
+    border: 1px solid black;
+    gap: 1px;
+    position: relative;
+    background-color: lightgray;
+    border-collapse: collapse;
+}
+
+.game-cell {
+    display: flex;
+    width: var(--grid-cell-width);
+    height: var(--grid-cell-width);
+    /*background-color: #dddada;*/
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    border: 1px solid dimgray;
+}

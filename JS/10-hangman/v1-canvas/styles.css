@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 800px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid green;
+    width: 100%;
+}
+
+.game {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.input.guess {
+    margin-top: 20px;
+    padding: 15px 25px;
+    font-size: 20px;
+}
+
+.letters {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    justify-content: center;
+}
+
+.letter-pattern {
+    font-size: 50px;
+}
+
+.keyboard {
+    display: flex;
+    margin-top: 10px;
+    gap: 5px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.letter {
+    display: flex;
+    padding: 15px;
+    border: 2px solid green;
+    border-radius: 10px;
+    background-color: lightgray;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+.letter:hover {
+    background-color: #837f7f;
+    color: white;
+}
+
+.letter.visited {
+    opacity: .5;
+}
+
+#canvas {
+    width: 300px;
+    height: 300px;
+    border: 1px solid green;
+    justify-content: center;
+    align-items: center;
+}

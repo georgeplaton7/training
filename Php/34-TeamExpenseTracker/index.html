@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense tracker</title>
+    <link rel="stylesheet" href="styles.css"></link>
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+<div id="mainContent">
+    <div class="header">
+        <h2>Expenses</h2>
+    </div>
+
+    <div class="container">
+        <div class="tabs">
+            <div class="header-tabs">
+                <div class="header-tab active" data-tab="tab1">
+                    <h3>Employees</h3>
+                </div>
+                <div class="header-tab" data-tab="tab2">
+                    <h3>Expenses</h3>
+                </div>
+                <div class="header-tab" data-tab="tab3">
+                    <h3>Reimbursements</h3>
+                </div>
+                <div class="header-tab" data-tab="tab4">
+                    <h3>Dashboard</h3>
+                </div>
+            </div>
+            <div id="errorContainer">
+            </div>
+            <div class="header-contents">
+                <div id="tab1" class="header-content active">
+                    <div class="inline-form-container">
+                        <form id="createEmployeeForm" class="inline-form" data-submit-btn="#createEmployeeBtn">
+                            <input name="name" type="text" placeholder="Name" required/>
+                            <input name="email" type="email" placeholder="Email" required/>
+                            <input name="department" type="text" placeholder="Department" required/>
+                            <input name="monthly_budget_cents" type="number" placeholder="Monthly budget (cents)" required/>
+                            <select name="role" placeholder="User role" required>
+                                <option value="USER">USER</option>
+                                <option value="MANAGER">MANAGER</option>
+                            </select>
+                            <button id="createEmployeeBtn" type="submit" disabled>Create</button>
+                        </form>
+                    </div>
+                    <div class="header-table-body">
+                    </div>
+                </div>
+                <div id="tab2" class="header-content">
+                    <div class="inline-form-container">
+                        <form id="createExpenseForm" class="inline-form" data-submit-btn="#createExpenseBtn">
+                            <select id="employeeSelect" name="employee"></select>
+                            <input name="merchant" type="text" placeholder="Merchant" required>
+                            <input name="description" type="text" placeholder="Description" required>
+                            <input name="amount_cents" type="number" placeholder="Amount" required>
+                            <select name="category" placeholder="Category" required>
+                                <option value="GADGETS">GADGETS</option>
+                                <option value="TRAVEL">TRAVEL</option>
+                                <option value="EVENTS">EVENTS</option>
+                            </select>
+                            <input name="expense_date" type="date" placeholder="Expense date" required>
+                            <button id="createExpenseBtn" type="submit" disabled>Create</button>
+                        </form>
+                    </div>
+
+                    <div class="header-table-body">
+
+                    </div>
+                </div>
+                <div id="tab3" class="header-content">
+                    <div class="inline-form-container">
+
+                    </div>
+
+                    <div class="header-table-body">
+
+                    </div>
+                </div>
+                <div id="tab4" class="header-content">
+                    <div id="dashboard"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

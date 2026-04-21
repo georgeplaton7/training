@@ -1,0 +1,95 @@
+body {
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 14px;
+}
+
+.main {
+    display: flex;
+    max-width: 960px;
+    justify-content: center;
+    flex-direction: column;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border-bottom: 1px green solid;
+    flex-grow: 2 1;
+}
+
+.header-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+#game {
+    display: grid;
+    margin-top: 50px;
+    margin: 50px auto;
+    gap: 1px;
+}
+
+.game-cell {
+    width: 30px;
+    height: 30px;
+    background-color: #74a6e4;
+}
+
+.game-cell:not(.mole) {
+    cursor: not-allowed;
+}
+
+
+.mole::hover {
+    background-color: red;
+}
+
+.mole {
+    background-color: rgb(244, 152, 152);
+    position: relative;
+    animation: pop 0.5s ease-in-out;
+    cursor: pointer;
+}
+
+.mole::after {
+    content: '👻';
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mole.hit::after {
+    content: '🤯';
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(0.6);
+        opacity: 0.5;
+    }
+    50% {
+        transform: scale(1.15);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+    }
+    
+}
+
+.stats {
+    color: blue;
+}

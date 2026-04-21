@@ -1,0 +1,111 @@
+id,description,reference,entry_date
+1,Owner cash investment to start business,,2026-02-01
+2,Purchase office equipment with cash,PO-0001,2026-02-01
+3,February office rent,LEASE-2026,2026-02-01
+4,Prepay 6 months of software hosting,VND-HOSTCO,2026-02-03
+5,Office supplies purchased on company credit card,CC-2025,2026-02-05
+6,Cash received for consulting engagement,INV-1001,2026-02-10
+7,Invoice issued to Acme Corp for product sale,INV-1002,2026-02-12
+8,Mid-February payroll,PAY-FEB-15,2026-02-15
+9,Business trip to client site (flight + hotel on CC),CC-2025,2026-02-18
+10,Acme Corp pays outstanding invoice INV-1002,PMT-1002,2026-02-20
+11,Monthly SaaS subscription charged to credit card,CC-2025,2026-02-25
+12,End-of-February payroll,PAY-FEB-28,2026-02-28
+13,March office rent,LEASE-2026,2026-03-01
+14,Pay February credit card statement in full,CC-STMT-FEB,2026-03-03
+15,Supplier invoice for quarterly office supplies (net 15),VND-BILL-0501,2026-03-05
+16,Cash product sale at trade show,INV-1003,2026-03-10
+17,Mid-March payroll,PAY-MAR-15,2026-03-15
+18,Pay supplier invoice VND-BILL-0501,CHK-2001,2026-03-20
+19,Mixed invoice cash receipt (consulting + product bundle),INV-1004,2026-03-22
+20,Client visit travel expenses (cash reimbursed),EXP-3001,2026-03-25
+21,Monthly SaaS subscription renewal on credit card,CC-2025,2026-03-28
+22,End-of-March payroll,PAY-MAR-31,2026-03-31
+23,April office rent,LEASE-2026,2026-04-01
+24,Pay March credit card statement in full,CC-STMT-MAR,2026-04-05
+25,Invoice issued to Beta Industries for product sale,INV-1005,2026-04-10
+26,Accrued salaries for Apr 18-20 (not yet paid),,2026-04-18
+27,May office rent,LEASE-2026,2026-05-01
+28,Beta Industries pays INV-1005,PMT-1005,2026-05-03
+29,Pay April accrued salaries,PAY-APR-ACCR,2026-05-08
+30,Product cash sale,INV-1006,2026-05-10
+31,Mid-May payroll,PAY-MAY-15,2026-05-15
+32,Client site visit travel on CC,CC-2025,2026-05-18
+33,Office supplies on CC,CC-2025,2026-05-22
+34,Monthly SaaS subscription on CC,CC-2025,2026-05-28
+35,End-of-May payroll,PAY-MAY-31,2026-05-31
+36,June office rent,LEASE-2026,2026-06-01
+37,Pay May credit card statement,CC-STMT-MAY,2026-06-03
+38,Invoice Gamma Corp for consulting,INV-1007,2026-06-10
+39,Purchase additional office equipment,PO-0002,2026-06-12
+40,Mid-June payroll,PAY-JUN-15,2026-06-15
+41,Supplier invoice for supplies (net 15),VND-BILL-0612,2026-06-20
+42,Gamma Corp pays INV-1007,PMT-1007,2026-06-25
+43,Monthly SaaS subscription on CC,CC-2025,2026-06-28
+44,End-of-June payroll and pay supplier,PAY-JUN-30,2026-06-30
+45,July office rent,LEASE-2026,2026-07-01
+46,Pay June credit card statement,CC-STMT-JUN,2026-07-03
+47,Product cash sale,INV-1008,2026-07-08
+48,Invoice Epsilon Inc for consulting,INV-1009,2026-07-10
+49,Prepay 6 months business insurance,VND-INSCO,2026-07-12
+50,Mid-July payroll,PAY-JUL-15,2026-07-15
+51,Epsilon Inc pays INV-1009,PMT-1009,2026-07-18
+52,Business travel on CC,CC-2025,2026-07-22
+53,Monthly SaaS subscription on CC,CC-2025,2026-07-28
+54,End-of-July payroll,PAY-JUL-31,2026-07-31
+55,August office rent,LEASE-2026,2026-08-01
+56,Pay July credit card statement,CC-STMT-JUL,2026-08-03
+57,Product cash sale,INV-1010,2026-08-05
+58,Invoice Zeta Industries,INV-1011,2026-08-10
+59,Industry conference travel on CC,CC-2025,2026-08-12
+60,Mid-August payroll,PAY-AUG-15,2026-08-15
+61,Product cash sale,INV-1012,2026-08-18
+62,Zeta Industries pays INV-1011,PMT-1011,2026-08-20
+63,Software developer licenses on CC,CC-2025,2026-08-25
+64,Monthly SaaS subscription on CC,CC-2025,2026-08-28
+65,End-of-August payroll,PAY-AUG-31,2026-08-31
+66,September office rent,LEASE-2026,2026-09-01
+67,Pay August credit card statement,CC-STMT-AUG,2026-09-03
+68,Eta Group bundled invoice (consulting + product),INV-1013,2026-09-05
+69,Product cash sale,INV-1014,2026-09-10
+70,Equipment service and repairs,VND-REPAIR,2026-09-12
+71,Mid-September payroll,PAY-SEP-15,2026-09-15
+72,Client meeting travel on CC,CC-2025,2026-09-18
+73,Invoice Theta Corp for consulting,INV-1015,2026-09-22
+74,Theta Corp pays INV-1015,PMT-1015,2026-09-25
+75,Monthly SaaS subscription on CC,CC-2025,2026-09-28
+76,End-of-September payroll,PAY-SEP-30,2026-09-30
+77,October office rent,LEASE-2026,2026-10-01
+78,Pay September credit card statement,CC-STMT-SEP,2026-10-03
+79,Product cash sale,INV-1016,2026-10-05
+80,Supplier invoice (net 15),VND-BILL-1008,2026-10-08
+81,Invoice Iota Solutions for consulting,INV-1017,2026-10-10
+82,Mid-October payroll,PAY-OCT-15,2026-10-15
+83,Pay supplier VND-BILL-1008,CHK-2002,2026-10-18
+84,Iota Solutions partial payment,PMT-1017A,2026-10-20
+85,Sales trip travel on CC,CC-2025,2026-10-22
+86,Purchase new workstation on CC,CC-2025,2026-10-25
+87,Monthly SaaS subscription on CC,CC-2025,2026-10-28
+88,End-of-October payroll,PAY-OCT-31,2026-10-31
+89,November office rent,LEASE-2026,2026-11-01
+90,Iota Solutions pays balance on INV-1017,PMT-1017B,2026-11-02
+91,Pay October credit card statement,CC-STMT-OCT,2026-11-03
+92,Product cash sale,INV-1018,2026-11-10
+93,Invoice Kappa Tech for consulting,INV-1019,2026-11-12
+94,Mid-November payroll,PAY-NOV-15,2026-11-15
+95,Office supplies on CC,CC-2025,2026-11-18
+96,Kappa Tech pays INV-1019,PMT-1019,2026-11-20
+97,Black Friday cash sale (product + service bundle),INV-1020,2026-11-25
+98,Monthly SaaS subscription on CC,CC-2025,2026-11-28
+99,End-of-November payroll,PAY-NOV-30,2026-11-30
+100,December office rent,LEASE-2026,2026-12-01
+101,Pay November credit card statement,CC-STMT-NOV,2026-12-03
+102,Product cash sale,INV-1021,2026-12-05
+103,Invoice Lambda Ltd for consulting,INV-1022,2026-12-08
+104,Year-end bonus to employees,PAY-BONUS-2026,2026-12-10
+105,Lambda Ltd pays INV-1022,PMT-1022,2026-12-12
+106,Mid-December payroll,PAY-DEC-15,2026-12-15
+107,"Team offsite (travel, cash)",EXP-3002,2026-12-18
+108,Owner distribution,DIV-2026,2026-12-22
+109,Monthly SaaS subscription on CC,CC-2025,2026-12-28
+110,End-of-December payroll,PAY-DEC-31,2026-12-31

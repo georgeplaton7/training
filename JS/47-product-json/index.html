@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product CRUD</title>
+  <link rel="stylesheet" href="styles.css"></link>
+  <script src="app.js" type="module" defer></script>
+</head>
+<body>
+<div id="loading" class="loading hidden">Loading...</div>
+  <div id="mainContainer">
+    <div class="header">
+      <h2>Product CRUD</h2>
+      <div class="info">
+        <span id="loggedInUser"></span>
+        <button id="logoutBtn" class="btn hidden">Logout</button>
+      </div>
+    </div>
+
+    <div id="loginPage" class="page hidden">
+      <h4>Login</h4>
+      <form id="loginForm" name="loginForm" class="form">
+        <div class="form-group">
+          <label for="username" class="form-group-label"></label>
+          <input id="username" name="username" type="text"
+                 placeholder="Enter username" value="emilys" required></input>
+        </div>
+        <div class="form-group">
+          <label for="password" class="form-group-label"></label>
+          <input id="password" name="password" type="password"
+                 placeholder="Enter pass" value="emilyspass" required></input>
+        </div>
+        <button type="submit" id="loginSubmitBtn" class="btn" disabled>Login</button>
+      </form>
+    </div>
+
+    <div id="productsPage" class="page hidden">
+      <div class="table-controls">
+        <button class="btn btn-primary" id="addNewBtn">Add new</button>
+      </div>
+      <div class="table-container">
+        <table>
+          <thead>
+          <tr>
+            <th>Title</th>
+            <th>Price</th>
+            <th>Category</th>
+            <th>Rating</th>
+            <th>Stock</th>
+          </tr>
+          </thead>
+          <tbody id="tableBody">
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div id="addProductModalOverlay" class="modal-overlay hidden">
+      <div id="addProductModal" class="modal">
+        <div class="modal-title">
+          <h3>Create product</h3>
+        </div>
+        <div class="modal-body">
+          <form id="createProductForm" name="createProductForm">
+            <div class="form-group">
+              <div class="form-group-label">
+                <label for="title">Title</label>
+                <input type="text" id="title" name="title" placeholder="Title of product" required/>
+              </div>
+              <div class="form-group-label">
+                <label for="price">Price</label>
+                <input type="number" id="price" name="price" placeholder="Price of product" required/>
+              </div>
+              <div class="form-group-label">
+                <label for="category">Category</label>
+                <select id="category" name="category">
+                  <option value="iphone">Iphone</option>
+                  <option value="macbook">Macbook</option>
+                  <option value="ipad">Ipad</option>
+                </select>
+              </div>
+              <div class="form-group-label">
+                <label for="rating">Rating</label>
+                <input type="number" min="0" max="5" id="rating" name="rating" placeholder="Rating of product" required/>
+              </div>
+              <div class="form-group-label">
+                <label for="stock">Stock</label>
+                <input type="number" id="stock" name="stock" placeholder="Stock of product" required/>
+              </div>
+              <button type="submit" id="submitCreateProductBtn" name="submitCreateProductBtn">Create</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

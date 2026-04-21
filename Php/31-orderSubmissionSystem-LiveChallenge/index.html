@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ordering System</title>
+    <script src="app.js" defer></script>
+    <link href="styles.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <div id="mainContent">
+        <div class="header">
+            <h2>Order System</h2>
+        </div>
+        <div class="container">
+            <div class="tab-headers">
+                <div class="tab-header active" data-tab="tab1">Products</div>
+                <div class="tab-header" data-tab="tab2">Orders</div>
+                <div class="tab-header" data-tab="tab3">Stats</div>
+                <div class="tab-header" data-tab="tab4">Top Products</div>
+                <div class="tab-header" data-tab="tab5">Category revenue</div>
+            </div>
+
+            <div id="tab1" class="tab-content active">
+                <div class="section">
+                    <h3>Add Product</h3>
+                    <form id="addProductForm" class="form-inline">
+                        <input name="name" placeholder="Product name" required>
+                        <input name="description" placeholder="Description">
+                        <select name="category" required>
+                            <option value="Ipad">Ipad</option>
+                            <option value="Iphone">Iphone</option>
+                            <option value="Macbook">Macbook</option>
+                            <option value="Tablet">Tablet</option>
+                        </select>
+                        <input name="price" type="number" placeholder="Price (cents)" required min="1">
+                        <input name="stock" type="number" placeholder="Stock" required min="0">
+                        <button type="submit" id="createProductBtn" class="button">Create</button>
+                    </form>
+                </div>
+                <div class="tab-table"></div>
+            </div>
+
+            <div id="tab2" class="tab-content">
+                <div class="tab-table"></div>
+            </div>
+
+            <div id="tab3" class="tab-content">
+                <div class="tab-table"></div>
+            </div>
+
+            <div id="tab4" class="tab-content">
+                <div class="tab-table"></div>
+            </div>
+
+            <div id="tab5" class="tab-content">
+                <div class="tab-table"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

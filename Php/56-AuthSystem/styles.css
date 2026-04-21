@@ -1,0 +1,74 @@
+body {
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 16px;
+}
+
+#mainContent {
+    display: flex;
+    width: 960px;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.container {
+    display: flex;
+    padding: 10px 15px;
+    margin-top: 15px;
+}
+
+.header {
+    display: flex;
+    width: 100%;
+    border-bottom: 1px solid green;
+}
+
+#loginForm {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px 0px;
+}
+
+.form-group > label{
+    display: flex;
+    width: 100px;
+}
+.form-group > input{
+    display: flex;
+    flex-grow: 1;
+    padding: 10px 15px;
+}
+
+.button {
+    padding: 10px 15px;
+    background-color: #3cb6b4;
+}
+
+.button:hover {
+    background-color: #283c3b;
+    color: white;
+}
+
+.authenticated {
+    display: none
+}
+
+.table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+.table th, .table td { padding: 8px 12px; text-align: left; border-bottom: 1px solid #e0e0e0; }
+.table thead th { background: #f5f5f5; font-weight: 600; border-bottom: 2px solid #ccc; }
+.table tbody tr:hover td { background: #e0f7fa; }
+
+.badge { display: inline-block; padding: 3px 8px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+.badge-success { background: #e6f4ea; color: #1a7f37; }
+.badge-error { background: #fde8e8; color: #c53030; }
+
+#adminPanel { margin-top: 20px; }
+#adminPanel h3 { margin: 16px 0 8px 0; }

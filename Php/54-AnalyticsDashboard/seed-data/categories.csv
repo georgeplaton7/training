@@ -1,0 +1,9 @@
+id,name,budget_monthly_cents,color
+1,Rent,150000,#e53935
+2,Groceries,60000,#43a047
+3,Transportation,30000,#1e88e5
+4,Entertainment,25000,#8e24aa
+5,Utilities,20000,#f4511e
+6,Dining,40000,#fb8c00
+7,Shopping,35000,#00897b
+8,Income,0,#2e7d32

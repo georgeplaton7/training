@@ -1,0 +1,80 @@
+body {
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    background-color: #1a1a2e;
+    color: #eee;
+}
+
+#mainContent {
+    max-width: 960px;
+    padding: 20px;
+    margin: 10px auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #4ecca3;
+    padding-bottom: 10px;
+}
+
+.stats {
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+}
+
+.stats strong {
+    color: #4ecca3;
+}
+
+#startAgainBtn {
+    padding: 8px 20px;
+    background-color: #4ecca3;
+    color: #1a1a2e;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#startAgainBtn:hover {
+    background-color: #3ab08a;
+}
+
+#instructions {
+    min-height: 24px;
+    color: #ccc;
+}
+
+#gameArea {
+    margin-top: 10px;
+    display: grid;
+    border: 2px solid #4ecca3;
+    gap: 1px;
+    background-color: #16213e;
+}
+
+.gridCell {
+    width: 25px;
+    height: 25px;
+    background-color: #0f3460;
+}
+
+.snakeHead {
+    background-color: #4ecca3;
+    border-radius: 4px;
+}
+
+.snakeBody {
+    background-color: #36b08a;
+    border-radius: 2px;
+}
+
+.snakeFood {
+    background-color: #e94560;
+    border-radius: 50%;
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Double-Entry Ledger</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <main class="app">
+        <header class="app-header">
+            <h1>Double-Entry Ledger</h1>
+            <p class="subtitle">Create a new journal entry — debits and credits must balance.</p>
+        </header>
+
+        <div class="layout">
+            <aside class="sidebar">
+                <section class="card accounts-card">
+                    <div class="accounts-header">
+                        <h2>Chart of Accounts</h2>
+                        <span class="badge-count" id="accountsCount">0</span>
+                    </div>
+                    <div class="accounts-legend">
+                        <span class="type-dot type-ASSET"></span>Asset
+                        <span class="type-dot type-LIABILITY"></span>Liability
+                        <span class="type-dot type-EQUITY"></span>Equity
+                        <span class="type-dot type-REVENUE"></span>Revenue
+                        <span class="type-dot type-EXPENSE"></span>Expense
+                    </div>
+                    <ul class="accounts-tree" id="accountsTree"></ul>
+                </section>
+            </aside>
+
+            <section class="card">
+                <h2 class="card-title">New Entry</h2>
+                <form id="entryForm" novalidate>
+                <div class="entry-header">
+                    <label class="field">
+                        <span>Description</span>
+                        <input type="text" name="description" maxlength="500" required placeholder="e.g. Paid February rent">
+                    </label>
+
+                    <div class="row">
+                        <label class="field">
+                            <span>Reference</span>
+                            <input type="text" name="reference" maxlength="255" placeholder="optional — INV, CHK, etc.">
+                        </label>
+                        <label class="field">
+                            <span>Date</span>
+                            <input type="date" name="entry_date" required>
+                        </label>
+                    </div>
+                </div>
+
+                <table class="lines-table" id="linesTable">
+                    <thead>
+                        <tr>
+                            <th class="col-num">#</th>
+                            <th class="col-account">Account</th>
+                            <th class="col-amount">Debit</th>
+                            <th class="col-amount">Credit</th>
+                            <th class="col-remove"></th>
+                        </tr>
+                    </thead>
+                    <tbody id="linesBody"></tbody>
+                    <tfoot>
+                        <tr class="totals-row">
+                            <td colspan="2" class="totals-label">Totals</td>
+                            <td class="col-amount"><span id="totalDebit">0.00</span></td>
+                            <td class="col-amount"><span id="totalCredit">0.00</span></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td colspan="5">
+                                <div class="balance-indicator" id="balanceIndicator">Enter amounts</div>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                <div class="actions">
+                    <button type="button" class="btn-secondary" id="addLineBtn">+ Add line</button>
+                    <div class="spacer"></div>
+                    <button type="button" class="btn-ghost" id="resetBtn">Cancel</button>
+                    <button type="submit" class="btn-primary" id="postBtn" disabled>Post entry</button>
+                </div>
+
+                <div class="result" id="result" hidden></div>
+            </form>
+        </section>
+        </div>
+    </main>
+</body>
+</html>

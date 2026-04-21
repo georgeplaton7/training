@@ -1,0 +1,26 @@
+id,parent_id,code,name,account_type,normal_balance
+1,,1000,Assets,ASSET,DEBIT
+2,,2000,Liabilities,LIABILITY,CREDIT
+3,,3000,Equity,EQUITY,CREDIT
+4,,4000,Revenue,REVENUE,CREDIT
+5,,5000,Expenses,EXPENSE,DEBIT
+6,1,1100,Current Assets,ASSET,DEBIT
+7,6,1110,Cash,ASSET,DEBIT
+8,6,1120,Accounts Receivable,ASSET,DEBIT
+9,6,1130,Prepaid Expenses,ASSET,DEBIT
+10,1,1200,Fixed Assets,ASSET,DEBIT
+11,10,1210,Equipment,ASSET,DEBIT
+12,10,1220,Accumulated Depreciation,ASSET,DEBIT
+13,2,2100,Current Liabilities,LIABILITY,CREDIT
+14,13,2110,Accounts Payable,LIABILITY,CREDIT
+15,13,2120,Credit Card,LIABILITY,CREDIT
+16,13,2130,Accrued Expenses,LIABILITY,CREDIT
+17,3,3100,Owner's Equity,EQUITY,CREDIT
+18,3,3200,Retained Earnings,EQUITY,CREDIT
+19,4,4100,Service Revenue,REVENUE,CREDIT
+20,4,4200,Product Revenue,REVENUE,CREDIT
+21,5,5100,Rent Expense,EXPENSE,DEBIT
+22,5,5200,Salary Expense,EXPENSE,DEBIT
+23,5,5300,Office Supplies,EXPENSE,DEBIT
+24,5,5400,Travel Expense,EXPENSE,DEBIT
+25,5,5500,Software Subscriptions,EXPENSE,DEBIT

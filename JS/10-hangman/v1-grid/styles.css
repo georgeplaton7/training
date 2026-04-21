@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 800px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid green;
+    width: 100%;
+}
+
+.game {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+#hangman-grid {
+    --grid-rows: 12;
+    --grid-cols: 10;
+    display: grid;
+    grid-template-rows: repeat(var(--grid-rows), 1fr);
+    grid-template-columns: repeat(var(--grid-cols), 1fr);
+    width: 300px;
+    height: 300px;
+    border: 1px solid green;
+}
+
+.hg-cell {
+    width: 30px;
+    height: 25px;
+}
+
+.hg-cell.gallows {
+    background-color: #8B4513;
+}
+
+.hg-cell.body-part {
+    background-color: #333;
+}
+
+.letters {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.letter-pattern {
+    font-size: 50px;
+}
+
+.keyboard {
+    display: flex;
+    margin-top: 10px;
+    gap: 5px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.letter {
+    display: flex;
+    padding: 15px;
+    border: 2px solid green;
+    border-radius: 10px;
+    background-color: lightgray;
+    font-size: 20px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.letter:hover {
+    background-color: #837f7f;
+    color: white;
+}
+
+.letter.visited {
+    opacity: .5;
+    pointer-events: none;
+}

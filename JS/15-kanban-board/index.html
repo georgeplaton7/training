@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kanban</title>
+    <link rel="stylesheet" href="styles.css"></link>
+    <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="main-container">
+    <div class="header">
+      <h2>Kanban board</h2>
+    </div>
+    <div class="board-container">
+        <div id="todo-column" class="todo column">
+          <div id="todo-create-container">
+            <div class="column-header">
+              <h4>Todo</h4>
+            </div>
+              <div></div>
+            <button id="todo-create-btn" class="createBtn button">Create new</button>
+          </div>
+        </div>
+        <div id="in-progress-column" class="in-progress column">
+          <div class="column-header">
+            <h4>In-progress</h4>
+          </div>
+        </div>
+        <div id="done-column" class="done column">
+          <div class="column-header">
+            <h4>Done</h4>
+          </div>
+        </div>
+    </div>
+    <div class="modal-overlay hidden">
+      <div class="modal">
+        <div class="modal-title">
+            <h2>Create task</h2>
+        </div>
+        <div class="modal-content">
+            <form id="create-task-form">
+                <div class="form-group">
+                    <label for="task-title">Title</label>
+                    <input type="text" class="form-control input" id="task-title" name="title" placeholder="Title">
+                </div>
+                <div class="form-group">
+                    <label for="task-name">Task description</label>
+                    <input type="text" class="form-control input" id="task-name" name="description" placeholder="Enter task description">
+                </div>
+            </form>
+        </div>
+        <div class="modal-controls">
+          <button id="cancelBtn" class="cancelBtn button">Cancel</button>
+          <button id="saveBtn" type="submit" class="saveBtn button">Save</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

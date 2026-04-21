@@ -1,0 +1,4 @@
+id,name,type,balance_cents,created_at
+1,Main Checking,checking,450000,2025-07-01
+2,Emergency Savings,savings,1200000,2025-07-01
+3,Travel Credit Card,credit_card,-185000,2025-07-01

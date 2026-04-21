@@ -1,0 +1,316 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: #f4f5f7;
+    color: #1f2329;
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.app {
+    max-width: 1240px;
+    margin: 32px auto;
+    padding: 0 20px;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+@media (max-width: 900px) {
+    .layout { grid-template-columns: 1fr; }
+}
+
+.card-title {
+    margin: 0 0 16px 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2329;
+}
+
+/* ---- Chart of Accounts sidebar ---- */
+.accounts-card {
+    padding: 16px 18px;
+    position: sticky;
+    top: 20px;
+    max-height: calc(100vh - 40px);
+    overflow-y: auto;
+}
+.accounts-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+.accounts-header h2 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2329;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+.badge-count {
+    background: #eef2ff;
+    color: #4f46e5;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 10px;
+}
+.accounts-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    font-size: 11px;
+    color: #6b7280;
+    padding: 8px 0 12px 0;
+    margin-bottom: 8px;
+    border-bottom: 1px solid #f0f2f5;
+}
+.type-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 4px;
+    vertical-align: middle;
+}
+.type-dot.type-ASSET     { background: #3b82f6; }
+.type-dot.type-LIABILITY { background: #ef4444; }
+.type-dot.type-EQUITY    { background: #8b5cf6; }
+.type-dot.type-REVENUE   { background: #10b981; }
+.type-dot.type-EXPENSE   { background: #f59e0b; }
+
+.accounts-tree {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 12.5px;
+}
+.accounts-tree li {
+    padding: 4px 6px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    line-height: 1.3;
+}
+.accounts-tree li.leaf { cursor: default; }
+.accounts-tree li.category {
+    font-weight: 600;
+    color: #4b5563;
+    margin-top: 2px;
+}
+.account-code {
+    font-family: 'SF Mono', Menlo, monospace;
+    font-size: 11px;
+    color: #9ca3af;
+    font-variant-numeric: tabular-nums;
+    min-width: 38px;
+}
+.account-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.account-balance {
+    font-family: 'SF Mono', Menlo, monospace;
+    font-size: 11.5px;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    min-width: 72px;
+}
+.account-balance.positive { color: #1f2329; }
+.account-balance.negative { color: #b91c1c; }
+.account-balance.zero     { color: #d1d5db; }
+.accounts-tree li.category .account-balance { font-weight: 600; }
+.account-type-marker {
+    width: 4px;
+    align-self: stretch;
+    border-radius: 2px;
+    flex-shrink: 0;
+}
+.accounts-tree li.type-ASSET     .account-type-marker { background: #3b82f6; }
+.accounts-tree li.type-LIABILITY .account-type-marker { background: #ef4444; }
+.accounts-tree li.type-EQUITY    .account-type-marker { background: #8b5cf6; }
+.accounts-tree li.type-REVENUE   .account-type-marker { background: #10b981; }
+.accounts-tree li.type-EXPENSE   .account-type-marker { background: #f59e0b; }
+
+.app-header h1 {
+    margin: 0 0 4px 0;
+    font-size: 24px;
+    letter-spacing: -0.2px;
+}
+.subtitle {
+    margin: 0 0 20px 0;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #e4e6eb;
+    border-radius: 8px;
+    padding: 20px 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+/* ---- Entry header ---- */
+.entry-header {
+    margin-bottom: 18px;
+}
+.entry-header .row {
+    display: grid;
+    grid-template-columns: 1fr 200px;
+    gap: 12px;
+    margin-top: 10px;
+}
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.field > span {
+    font-size: 12px;
+    font-weight: 600;
+    color: #4b5563;
+    letter-spacing: 0.2px;
+}
+.field input,
+.lines-table input,
+.lines-table select {
+    padding: 7px 9px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    font-size: 13px;
+    font-family: inherit;
+    background: #fff;
+}
+.field input:focus,
+.lines-table input:focus,
+.lines-table select:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+/* ---- Lines table ---- */
+.lines-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 12px;
+}
+.lines-table th {
+    background: #f9fafb;
+    font-size: 11px;
+    font-weight: 600;
+    color: #4b5563;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    padding: 8px 10px;
+    text-align: left;
+    border-bottom: 1px solid #e4e6eb;
+}
+.lines-table td {
+    padding: 6px 8px;
+    border-bottom: 1px solid #f0f2f5;
+    vertical-align: middle;
+}
+.col-num      { width: 42px; text-align: center; color: #9ca3af; }
+.col-account  { width: auto; }
+.col-amount   { width: 130px; text-align: right; }
+.col-remove   { width: 40px; text-align: center; }
+
+.lines-table select {
+    width: 100%;
+}
+.lines-table input[type="number"] {
+    width: 100%;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+.remove-btn {
+    width: 26px;
+    height: 26px;
+    border: none;
+    background: transparent;
+    color: #9ca3af;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 4px;
+    line-height: 1;
+}
+.remove-btn:hover { background: #fee2e2; color: #b91c1c; }
+.remove-btn:disabled { cursor: not-allowed; opacity: 0.3; }
+
+/* ---- Totals ---- */
+.totals-row td {
+    border-top: 2px solid #e4e6eb;
+    border-bottom: none;
+    padding-top: 10px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+.totals-label {
+    text-align: right;
+    color: #4b5563;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.balance-indicator {
+    margin-top: 6px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: center;
+    background: #f3f4f6;
+    color: #6b7280;
+}
+.balance-indicator.balanced   { background: #d1fae5; color: #065f46; }
+.balance-indicator.unbalanced { background: #fee2e2; color: #991b1b; }
+
+/* ---- Actions ---- */
+.actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+    align-items: center;
+}
+.actions .spacer { flex: 1; }
+
+.btn-primary,
+.btn-secondary,
+.btn-ghost {
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: inherit;
+    border-radius: 5px;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+.btn-primary { background: #4f46e5; color: #fff; }
+.btn-primary:hover:not(:disabled) { background: #4338ca; }
+.btn-primary:disabled { background: #c7d2fe; cursor: not-allowed; }
+
+.btn-secondary { background: #fff; color: #4f46e5; border-color: #c7d2fe; }
+.btn-secondary:hover { background: #eef2ff; }
+
+.btn-ghost { background: transparent; color: #6b7280; }
+.btn-ghost:hover { background: #f3f4f6; }
+
+/* ---- Result message ---- */
+.result {
+    margin-top: 14px;
+    padding: 10px 14px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+.result.success { background: #d1fae5; color: #065f46; }
+.result.error   { background: #fee2e2; color: #991b1b; }

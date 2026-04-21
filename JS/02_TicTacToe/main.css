@@ -1,0 +1,70 @@
+body {
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+}
+
+#mainContent {
+    max-width: 960px;
+    padding: 20px;
+    margin: 10px auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    border-bottom: 2px solid green;
+}
+
+.card {
+    padding: 20px;
+    border: 1px solid rgb(207, 207, 207);
+    border-width: 1px;
+}
+
+.button {
+    padding: 10px 20px;
+    background-color: green;
+    color: white;
+}
+
+#gameArea {
+    display: inline-grid;
+    grid-template-rows: repeat(3, auto);
+    grid-template-columns: repeat(3, auto);
+    gap: 2px;
+}
+
+.gridCell {
+    width: 30px;
+    height: 30px;
+    background-color: #3ab08a;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+}
+
+.gridCell:hover {
+    background-color: #387bca;
+    transform: scale(80%);
+}
+
+.gridCellWin {
+    background-color: #f1c40f;
+    transform: scale(110%);
+}
+
+.gridCellError {
+    background-color: #e74c3c;
+    animation: shakeCell 0.5s ease;
+}
+
+@keyframes shakeCell {
+    0%   { transform: translateX(0); }
+    20%  { transform: translateX(-3px); }
+    40%  { transform: translateX(3px); }
+    60%  { transform: translateX(-3px); }
+    80%  { transform: translateX(3px); }
+    100% { transform: translateX(0); }
+}

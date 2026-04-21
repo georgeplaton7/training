@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense tracker</title>
+  <link rel="stylesheet" href="styles.css"></link>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<div class="main-container">
+  <div class="header">
+    <h2>Expense Tracker</h2>
+    <div id="stats"></div>
+  </div>
+  <div class="tx-container">
+    <div class="add-tx-container">
+      <button id="show-tx-modal-btn" class="btn btn-secondary">Add transaction</button>
+    </div>
+    <div class="tx-table-container">
+      <table id="tx-table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Amount</th>
+            <th>Type</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="tx-table-body">
+
+        </tbody>
+      </table>
+    </div>
+    <div class="modal-overlay hidden">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title">Add transaction</h3>
+        </div>
+        <div class="modal-body">
+          <form id="add-tx-form" name="addTxForm" class="form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" class="form-control" id="name" name="name">
+            </div>
+            <div class="form-group">
+              <label for="description">Description</label>
+              <input type="text" class="form-control" id="description" name="description">
+            </div>
+            <div class="form-group">
+              <label for="amount">Amount</label>
+              <input type="number" class="form-control" id="amount" name="amount">
+            </div>
+            <div class="form-group">
+              <label for="type">Type</label>
+              <select class="form-control" id="type" name="type">
+                <option value="cash">Cash</option>
+                <option value="card">Card</option>
+                <option value="wire">Wire transfer</option>
+              </select>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button id="cancel-tx-form-btn" type="button" class="btn btn-secondary">Cancel</button>
+          <button id="add-tx-form-btn" type="submit" class="btn btn-primary" disabled>Add transaction</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

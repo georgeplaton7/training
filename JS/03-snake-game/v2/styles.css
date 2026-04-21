@@ -1,0 +1,73 @@
+
+:root {
+    --rows: 10;
+    --cell-size: 25px;
+}
+
+body {
+    box-sizing: border-box;
+
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 12px;
+    gap: 16px;
+    border-bottom: 1px solid green;
+}
+.btn {
+    padding: 8px 16px; border: none; border-radius: 4px;
+    cursor: pointer; font-size: 14px; background: #0066cc; color: white;
+}
+.btn:hover { background: #0052a3; }
+.btn:disabled { background: #ccc; cursor: not-allowed; }
+
+.main-container {
+    width: 960px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+}
+
+#mainGrid {
+    display: grid;
+    grid-template-rows: repeat(var(--rows), 1fr);
+    grid-template-columns: repeat(var(--rows), 1fr);
+    width: calc(var(--rows) * var(--cell-size));
+    height: calc(var(--rows) * var(--cell-size));
+    /*gap: 1px;*/
+}
+
+.cell {
+    display: flex;
+    width: var(--cell-size);
+    height: var(--cell-size);
+    background-color: #c1c0c0;
+}
+
+.cell.black {
+    background-color: black;
+    border-bottom: 5px solid green;
+    box-sizing: border-box;
+}
+
+.snakeHead {
+    background-color: #0d6efd;
+    border: 1px solid red;
+    box-sizing: border-box;
+}
+
+.snakeBody {
+    background-color: #325280;
+    border: 1px solid #4e4040;
+    box-sizing: border-box;
+}
+
+.food {
+    background-color: #50b5b5;
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Analytics Dashboard</title>
+  <link rel="stylesheet" href="styles.css"></link>
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+<div id="mainContent">
+  <div class="header">
+    <h2>Analytics dashboard</h2>
+  </div>
+
+  <div class="container">
+    <div id="statCards" class="stat-cards"></div>
+    <div class="tabs">
+      <div class="tab-headers">
+        <div class="tab-header active" data-tab="accountsContainer">
+          Accounts
+        </div>
+        <div class="tab-header" data-tab="categoriesContainer">
+          Categories
+        </div>
+        <div class="tab-header" data-tab="transactionsContainer">
+          Transactions
+        </div>
+        <div class="tab-header" data-tab="runningBalancePerAccount">Running balance</div>
+        <div class="tab-header" data-tab="monthlyTrends">Monthly Trends</div>
+        <div class="tab-header" data-tab="categoryRanking">Category Ranking</div>
+        <div class="tab-header" data-tab="dailySpending">Daily Spending</div>
+        <div class="tab-header" data-tab="budgetVsActual">Budget vs Actual</div>
+        <div class="tab-header" data-tab="topSpendingStreaks">Spending Streaks</div>
+      </div>
+      <div class="tab-contents">
+        <div id="accountsContainer" class="section tab-content active"></div>
+        <div id="categoriesContainer" class="section tab-content"></div>
+        <div id="transactionsContainer" class="section tab-content">
+          <div class="tab-table"></div>
+          <div class="pagination">
+            <button id="prevPage" class="btn">← Prev</button>
+            <span id="pageInfo">Page 1</span>
+            <button id="nextPage" class="btn">Next →</button>
+          </div>
+        </div>
+        <div id="runningBalancePerAccount" class="section tab-content"></div>
+        <div id="monthlyTrends" class="section tab-content"></div>
+        <div id="categoryRanking" class="section tab-content"></div>
+        <div id="dailySpending" class="section tab-content"></div>
+        <div id="budgetVsActual" class="section tab-content"></div>
+        <div id="topSpendingStreaks" class="section tab-content"></div>
+      </div>
+    </div>
+
+
+  </div>
+</div>
+
+</body>
+</html>
